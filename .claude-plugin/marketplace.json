@@ -1,0 +1,21 @@
+{
+  "name": "mcmeans-agent-skills",
+  "owner": {
+    "name": "Luke McMeans"
+  },
+  "metadata": {
+    "description": "Personal universal Agent Skills for Antigravity, Claude Code, and Codex",
+    "version": "1.0.0"
+  },
+  "plugins": [
+    {
+      "name": "ui-unslop",
+      "description": "5-phase UI, theme, and visual design quality protocol combining heydamir/unslop multi-agent critique, deterministic anti-slop/preflight gates, and live desktop/mobile browser QA.",
+      "source": "./",
+      "strict": false,
+      "skills": [
+        "./skills/ui-unslop"
+      ]
+    }
+  ]
+}
